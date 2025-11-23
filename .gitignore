@@ -1,0 +1,15 @@
+# Virtual environments
+.venv/
+
+# Bytecode / caches
+__pycache__/
+*.py[cod]
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build
+*.egg-info/
